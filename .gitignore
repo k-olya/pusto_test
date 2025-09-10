@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.pyc
+
+# Environment / secrets
+.env
+*.env
+
+# Django
+*.sqlite3
+db.sqlite3
+media/
+staticfiles/
+
+# Migrations (optional to keep out)
+*/migrations/*.pyc
+*/migrations/*.py
+*/migrations/__pycache__/
+
+# IDE / editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-project
+*.sublime-workspace
+
+# Byte-compiled / cache
+*.pyc
+*.pyo
+*.pyd
+*.cache
+*.coverage
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Logs
+*.log
+
+# MacOS
+.DS_Store
+
+# Node / frontend (if you have frontend code)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Temporary files
+*.tmp
+*.bak
